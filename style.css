@@ -1,0 +1,60 @@
+p {
+  font-family: sans-serif; /* для шрифта */
+  font-size: 16px;
+  line-height: 1.5;
+}
+.container {
+  padding-left: 60px;         /* для отдаления текста от краев коробки */
+  padding-right: 60px;
+}
+.content h1 {
+  text-align: center; /*для центрирования заголовков*/
+}
+body {
+  margin: 0;
+  padding: 0;
+  display: flex; /* Оказывается! наличие на странице полоски для прокрутки вверх и вниз влияет на ширину основной "страницы" */
+  justify-content: center;
+  align-items: stretch; 
+  min-height: 100vh;
+}
+.wrapper {
+  display: flex;
+  width: 100%;
+  flex: 1;
+}
+.side-bar {
+  width: 250px;           /* ширина боковых полос */
+}
+.left-bar {
+  background-color: #3498db;
+}
+
+.right-bar {
+  background-color: #3498db;
+}
+.content {
+  flex: 1;        
+  padding: 20px;
+  background: #fffbf5; /* для цвета "страницы" */
+}
+img {
+  max-width: 75%; /* для изображений и их размера */
+  height: auto;
+  display: block;
+    margin-left: auto;
+    margin-right: auto
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #000000; /* для наличия верхней полосы */
+}
+.menu {
+        display: flex; /* для кнопки помощи */
+        gap: 15px;
+    }
+    .menu__item {
+        color: #000000; /*для кнопки помощи*/
+        text-decoration: none;
+    }
